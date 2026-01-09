@@ -1,0 +1,5 @@
+package com.codegnan.exceptions;
+
+public class GlobalExceptionHandler {
+
+}

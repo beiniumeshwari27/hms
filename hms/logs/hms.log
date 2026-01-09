@@ -1,0 +1,139 @@
+2026-01-06T14:16:54.305+05:30  INFO 15680 --- [hms] [restartedMain] com.codegnan.HmsApplication              : Starting HmsApplication using Java 24.0.2 with PID 15680 (C:\jfs41sts\hms\target\classes started by umesh in C:\jfs41sts\hms)
+2026-01-06T14:16:54.315+05:30 DEBUG 15680 --- [hms] [restartedMain] com.codegnan.HmsApplication              : Running with Spring Boot v4.0.0, Spring v7.0.1
+2026-01-06T14:16:54.317+05:30  INFO 15680 --- [hms] [restartedMain] com.codegnan.HmsApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-01-06T14:16:54.695+05:30  INFO 15680 --- [hms] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-06T14:16:54.697+05:30  INFO 15680 --- [hms] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-06T14:16:58.743+05:30  INFO 15680 --- [hms] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T14:16:59.190+05:30  INFO 15680 --- [hms] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 411 ms. Found 4 JPA repository interfaces.
+2026-01-06T14:17:00.975+05:30  INFO 15680 --- [hms] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8083 (http)
+2026-01-06T14:17:01.028+05:30  INFO 15680 --- [hms] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T14:17:01.028+05:30  INFO 15680 --- [hms] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-01-06T14:17:01.173+05:30  INFO 15680 --- [hms] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6472 ms
+2026-01-06T14:17:01.694+05:30  INFO 15680 --- [hms] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-06T14:17:01.850+05:30  INFO 15680 --- [hms] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-01-06T14:17:03.437+05:30  INFO 15680 --- [hms] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T14:17:03.531+05:30  INFO 15680 --- [hms] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T14:17:05.131+05:30  INFO 15680 --- [hms] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e489cac
+2026-01-06T14:17:05.140+05:30  INFO 15680 --- [hms] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T14:17:05.581+05:30  INFO 15680 --- [hms] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/hms3?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: hms3/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T14:17:09.236+05:30  INFO 15680 --- [hms] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T14:17:10.891+05:30  INFO 15680 --- [hms] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T14:17:11.252+05:30  INFO 15680 --- [hms] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T14:17:12.675+05:30  WARN 15680 --- [hms] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T14:17:14.521+05:30  INFO 15680 --- [hms] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8083 (http) with context path '/'
+2026-01-06T14:17:14.548+05:30  INFO 15680 --- [hms] [restartedMain] com.codegnan.HmsApplication              : Started HmsApplication in 21.635 seconds (process running for 25.519)
+2026-01-06T14:19:33.929+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-06T14:19:33.931+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-06T14:19:33.940+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2026-01-06T14:19:38.724+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 3506 ms
+2026-01-06T14:20:33.660+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-5] c.c.exceptions.GlobalExceptionHandler    : Validation failed: pid: Patient ID is required, paymentType: Payment type is required, did: Doctor ID is required, visitDateStr: Visit date is required, diagnosis: Diagnosis is required
+2026-01-06T14:20:33.737+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.codegnan.dto.VisitDto> com.codegnan.controller.VisitController.createVisit(com.codegnan.dto.VisitDto) with 5 errors: [Field error in object 'visitDto' on field 'pid': rejected value [null]; codes [NotNull.visitDto.pid,NotNull.pid,NotNull.java.lang.Integer,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [visitDto.pid,pid]; arguments []; default message [pid]]; default message [Patient ID is required]] [Field error in object 'visitDto' on field 'paymentType': rejected value [null]; codes [NotBlank.visitDto.paymentType,NotBlank.paymentType,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [visitDto.paymentType,paymentType]; arguments []; default message [paymentType]]; default message [Payment type is required]] [Field error in object 'visitDto' on field 'did': rejected value [null]; codes [NotNull.visitDto.did,NotNull.did,NotNull.java.lang.Integer,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [visitDto.did,did]; arguments []; default message [did]]; default message [Doctor ID is required]] [Field error in object 'visitDto' on field 'visitDateStr': rejected value [null]; codes [NotBlank.visitDto.visitDateStr,NotBlank.visitDateStr,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [visitDto.visitDateStr,visitDateStr]; arguments []; default message [visitDateStr]]; default message [Visit date is required]] [Field error in object 'visitDto' on field 'diagnosis': rejected value [null]; codes [NotBlank.visitDto.diagnosis,NotBlank.diagnosis,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [visitDto.diagnosis,diagnosis]; arguments []; default message [diagnosis]]; default message [Diagnosis is required]] ]
+2026-01-06T14:22:07.249+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-6] c.codegnan.controller.DoctorController   : POST /doctors
+2026-01-06T14:22:07.293+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-6] com.codegnan.service.DoctorServiceImpl   : Hiring new doctor
+2026-01-06T14:22:07.515+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-6] com.codegnan.service.DoctorServiceImpl   : Doctor created with ID 1
+2026-01-06T14:22:07.671+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-6] c.codegnan.controller.DoctorController   : Doctor created with ID 1
+2026-01-06T14:22:42.539+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.DoctorController   : POST /doctors
+2026-01-06T14:22:42.543+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] com.codegnan.service.DoctorServiceImpl   : Hiring new doctor
+2026-01-06T14:22:42.573+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] com.codegnan.service.DoctorServiceImpl   : Doctor created with ID 2
+2026-01-06T14:22:42.595+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.DoctorController   : Doctor created with ID 2
+2026-01-06T14:23:21.299+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.controller.DoctorController   : POST /doctors
+2026-01-06T14:23:21.305+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-8] com.codegnan.service.DoctorServiceImpl   : Hiring new doctor
+2026-01-06T14:23:21.309+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-8] com.codegnan.service.DoctorServiceImpl   : Doctor created with ID 3
+2026-01-06T14:23:21.342+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.controller.DoctorController   : Doctor created with ID 3
+2026-01-06T14:25:16.512+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-1] c.codegnan.controller.DoctorController   : POST /doctors
+2026-01-06T14:25:16.536+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-1] com.codegnan.service.DoctorServiceImpl   : Hiring new doctor
+2026-01-06T14:25:16.547+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-1] com.codegnan.service.DoctorServiceImpl   : Doctor created with ID 4
+2026-01-06T14:25:16.596+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-1] c.codegnan.controller.DoctorController   : Doctor created with ID 4
+2026-01-06T14:25:36.519+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-2] c.codegnan.controller.DoctorController   : GET /doctors
+2026-01-06T14:25:36.521+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-2] com.codegnan.service.DoctorServiceImpl   : Fetching all doctors
+2026-01-06T14:25:37.395+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-2] com.codegnan.service.DoctorServiceImpl   : Total doctors found: 4
+2026-01-06T14:29:35.537+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-10] c.codegnan.controller.DoctorController   : PUT /doctors/1
+2026-01-06T14:29:35.541+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-10] com.codegnan.service.DoctorServiceImpl   : Updating doctor with ID 1
+2026-01-06T14:29:35.608+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-10] com.codegnan.service.DoctorServiceImpl   : Doctor updated successfully with ID 1
+2026-01-06T14:30:10.611+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-7] c.codegnan.controller.DoctorController   : DELETE /doctors/4
+2026-01-06T14:30:10.627+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-7] com.codegnan.service.DoctorServiceImpl   : Deleting doctor with ID 4
+2026-01-06T14:30:10.652+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-7] com.codegnan.service.DoctorServiceImpl   : Doctor deleted with ID 4
+2026-01-06T14:31:02.254+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-5] c.codegnan.controller.PatientController  : POST/patients
+2026-01-06T14:31:02.258+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-5] c.codegnan.service.PatientServiceImpl    : Registering new Patient
+2026-01-06T14:31:02.272+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-5] c.codegnan.service.PatientServiceImpl    : patient Registered with id 5
+2026-01-06T14:31:02.316+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-5] c.codegnan.controller.PatientController  : Patient craeted with ID 5 
+2026-01-06T14:31:39.224+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-6] c.codegnan.controller.PatientController  : POST/patients
+2026-01-06T14:31:39.243+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-6] c.codegnan.service.PatientServiceImpl    : Registering new Patient
+2026-01-06T14:31:39.247+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-6] c.codegnan.service.PatientServiceImpl    : patient Registered with id 6
+2026-01-06T14:31:39.263+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-6] c.codegnan.controller.PatientController  : Patient craeted with ID 6 
+2026-01-06T14:32:11.615+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.PatientController  : POST/patients
+2026-01-06T14:32:11.623+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.service.PatientServiceImpl    : Registering new Patient
+2026-01-06T14:32:11.625+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.service.PatientServiceImpl    : patient Registered with id 7
+2026-01-06T14:32:11.644+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.PatientController  : Patient craeted with ID 7 
+2026-01-06T14:32:13.339+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.controller.PatientController  : POST/patients
+2026-01-06T14:32:13.374+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.service.PatientServiceImpl    : Registering new Patient
+2026-01-06T14:32:13.382+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.service.PatientServiceImpl    : patient Registered with id 8
+2026-01-06T14:32:13.415+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.controller.PatientController  : Patient craeted with ID 8 
+2026-01-06T14:32:58.526+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-4] c.codegnan.controller.PatientController  : GET/patients
+2026-01-06T14:32:58.526+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-4] c.codegnan.service.PatientServiceImpl    : fetching all patients
+2026-01-06T14:32:58.580+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-4] c.codegnan.service.PatientServiceImpl    : Total Patients found : 4
+2026-01-06T14:33:53.762+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-1] c.codegnan.controller.PatientController  : PUT/patients/4 
+2026-01-06T14:33:53.795+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-1] c.codegnan.service.PatientServiceImpl    : Patient Not Found with Id 4
+2026-01-06T14:33:53.802+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-1] c.c.exceptions.GlobalExceptionHandler    : Patient not found: Patient id : 4Not found
+2026-01-06T14:33:53.808+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.codegnan.exceptions.InvalidPatientIdException: Patient id : 4Not found]
+2026-01-06T14:34:10.703+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-2] c.codegnan.controller.PatientController  : PUT/patients/1 
+2026-01-06T14:34:10.760+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-2] c.codegnan.service.PatientServiceImpl    : Patient Not Found with Id 1
+2026-01-06T14:34:10.768+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-2] c.c.exceptions.GlobalExceptionHandler    : Patient not found: Patient id : 1Not found
+2026-01-06T14:34:10.779+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.codegnan.exceptions.InvalidPatientIdException: Patient id : 1Not found]
+2026-01-06T14:34:50.794+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-3] c.codegnan.controller.PatientController  : PUT/patients/5 
+2026-01-06T14:34:50.833+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-3] c.codegnan.service.PatientServiceImpl    : patient Updated Successfully with Id 5
+2026-01-06T14:35:38.815+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-10] c.codegnan.controller.PatientController  : DELETE /patients/8
+2026-01-06T14:35:38.815+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-10] c.codegnan.service.PatientServiceImpl    : Deleting doctor with Id 8 
+2026-01-06T14:35:38.922+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-10] c.codegnan.service.PatientServiceImpl    : Patient deleted with id 8
+2026-01-06T14:37:06.916+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-5] c.codegnan.controller.VisitController    : POST /visits (patientId=1, doctorId=1)
+2026-01-06T14:37:06.925+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-5] com.codegnan.service.VisitServiceImpl    : Creating visit for patient 1 and doctor 1
+2026-01-06T14:37:06.926+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-5] com.codegnan.service.VisitServiceImpl    : Patient not found for visit, ID 1
+2026-01-06T14:37:06.946+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-5] c.c.exceptions.GlobalExceptionHandler    : Patient not found: Patient ID 1 not found
+2026-01-06T14:37:06.956+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.codegnan.exceptions.InvalidPatientIdException: Patient ID 1 not found]
+2026-01-06T14:38:58.854+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.VisitController    : POST /visits (patientId=5, doctorId=1)
+2026-01-06T14:38:58.859+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] com.codegnan.service.VisitServiceImpl    : Creating visit for patient 5 and doctor 1
+2026-01-06T14:38:58.908+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] com.codegnan.service.VisitServiceImpl    : Visit created with ID 1
+2026-01-06T14:38:58.932+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.VisitController    : Visit created with ID 1
+2026-01-06T14:39:33.748+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.controller.VisitController    : POST /visits (patientId=6, doctorId=2)
+2026-01-06T14:39:33.753+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-8] com.codegnan.service.VisitServiceImpl    : Creating visit for patient 6 and doctor 2
+2026-01-06T14:39:33.793+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-8] com.codegnan.service.VisitServiceImpl    : Visit created with ID 2
+2026-01-06T14:39:33.800+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-8] c.codegnan.controller.VisitController    : Visit created with ID 2
+2026-01-06T14:40:12.744+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-4] c.codegnan.controller.VisitController    : POST /visits (patientId=7, doctorId=3)
+2026-01-06T14:40:12.744+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-4] com.codegnan.service.VisitServiceImpl    : Creating visit for patient 7 and doctor 3
+2026-01-06T14:40:12.770+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-4] com.codegnan.service.VisitServiceImpl    : Visit created with ID 3
+2026-01-06T14:40:12.793+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-4] c.codegnan.controller.VisitController    : Visit created with ID 3
+2026-01-06T14:41:50.862+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-2] c.codegnan.controller.VisitController    : GET /visits/doctor/2
+2026-01-06T14:41:50.862+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-2] com.codegnan.service.VisitServiceImpl    : Fetching visits for doctor ID 2
+2026-01-06T14:41:51.703+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-2] com.codegnan.service.VisitServiceImpl    : Found 1 visits for doctor ID 2
+2026-01-06T14:42:05.733+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-3] c.codegnan.controller.VisitController    : GET /visits/patient/6
+2026-01-06T14:42:05.734+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-3] com.codegnan.service.VisitServiceImpl    : Fetching visits for patient ID 6
+2026-01-06T14:42:05.763+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-3] com.codegnan.service.VisitServiceImpl    : Found 1 visits for patient ID 6
+2026-01-06T14:43:57.661+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-7] c.codegnan.controller.VisitController    : PUT /visits/1
+2026-01-06T14:43:57.661+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-7] c.codegnan.controller.VisitController    : Visit ID mismatch: path=1, body=1073741824
+2026-01-06T14:43:57.667+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-7] c.c.exceptions.GlobalExceptionHandler    : Visit not found: Visit ID in path and body must match
+2026-01-06T14:43:57.671+05:30  WARN 15680 --- [hms] [http-nio-8083-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.codegnan.exceptions.InvalidVisitIdException: Visit ID in path and body must match]
+2026-01-06T14:44:30.192+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-5] c.codegnan.controller.VisitController    : PUT /visits/1
+2026-01-06T14:44:30.194+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-5] com.codegnan.service.VisitServiceImpl    : Updating visit with ID 1
+2026-01-06T14:44:30.214+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-5] com.codegnan.service.VisitServiceImpl    : Visit updated successfully with ID 1
+2026-01-06T14:45:43.789+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] c.codegnan.controller.VisitController    : DELETE /visits/3
+2026-01-06T14:45:43.794+05:30  INFO 15680 --- [hms] [http-nio-8083-exec-9] com.codegnan.service.VisitServiceImpl    : Deleting visit with ID 3
+2026-01-06T14:45:43.809+05:30 DEBUG 15680 --- [hms] [http-nio-8083-exec-9] com.codegnan.service.VisitServiceImpl    : Visit deleted with ID 3
+2026-01-06T15:03:49.810+05:30  WARN 15680 --- [hms] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m44s148ms178µs).
+2026-01-06T15:09:50.422+05:30  WARN 15680 --- [hms] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m546ms320µs600ns).
+2026-01-06T16:18:15.230+05:30  INFO 15680 --- [hms] [RMI TCP Connection(136)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-01-06T16:18:15.407+05:30  INFO 15680 --- [hms] [RMI TCP Connection(136)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06T16:18:15.457+05:30  INFO 15680 --- [hms] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-06T16:18:15.534+05:30  INFO 15680 --- [hms] [RMI TCP Connection(136)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T16:18:15.627+05:30  INFO 15680 --- [hms] [RMI TCP Connection(136)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-06T16:18:15.651+05:30  INFO 15680 --- [hms] [RMI TCP Connection(136)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

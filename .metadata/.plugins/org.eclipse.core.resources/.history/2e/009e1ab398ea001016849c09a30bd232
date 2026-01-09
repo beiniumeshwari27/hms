@@ -1,0 +1,5 @@
+package com.codegnan.repo;
+
+public class PatientRepo {
+
+}

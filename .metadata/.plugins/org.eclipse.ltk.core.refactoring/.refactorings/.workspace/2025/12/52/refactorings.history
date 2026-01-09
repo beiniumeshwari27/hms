@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy Project &apos;rest-01&apos;" description="Copy Project &apos;rest-01&apos;" destination="C:/jfs41sts" element="/rest-01" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="spring-rest-mapstruct" stamp="1766569171606"/>
+</session>
